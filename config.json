@@ -1,0 +1,38 @@
+{
+  "app_info": {
+    "tool_name": "AL TOOL PRO",
+    "developer": "KG UNLOCKER ALLORD",
+    "version": "1.0.0",
+    "force_update": false,
+    "update_url": "https://t.me",
+    "maintenance_mode": false,
+    "maintenance_message": "جاري تحديث السيرفر وإضافة حمايات 2026 جديدة، سنعود خلال دقائق!"
+  },
+  "access_control": {
+    "mode": "FREE",
+    "show_welcome_popup": true,
+    "welcome_title": "مرحباً بك في أداة AL TOOL PRO V1.0",
+    "welcome_message": "تطوير: KG UNLOCKER ALLORD\nالأداة مجانية بالكامل لدعم جميع الفنيين.\nيرجى دعمنا بالاشتراك في قنواتنا الرسمية لضمان استمرار التحديثات المجانية!",
+    "auto_open_tiktok_on_start": true,
+    "tiktok_redirect_url": "https://tiktok.com"
+  },
+  "social_and_support": {
+    "whatsapp_number": "+96179107838",
+    "whatsapp_direct_link": "https://wa.me",
+    "tiktok": "https://tiktok.com",
+    "telegram": "https://t.me",
+    "youtube": "https://youtube.com"
+  },
+  "features_status": {
+    "xiaomi_enabled": true,
+    "samsung_enabled": true,
+    "samsung_eub_enabled": true,
+    "huawei_honor_enabled": true,
+    "oppo_realme_enabled": true,
+    "infinix_tecno_enabled": true,
+    "vivo_enabled": true,
+    "spd_universal_enabled": true,
+    "hardware_memory_check_enabled": true,
+    "remote_support_enabled": true
+  }
+}
